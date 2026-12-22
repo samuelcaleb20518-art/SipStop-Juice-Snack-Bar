@@ -1,0 +1,8 @@
+code,name,category,price,stock
+J01,Orange Juice,Beverages,40.00,24
+J02,Watermelon Juice,Beverages,45.00,0
+S01,Veg Sandwich,Snacks,50.00,12
+S02,French Fries,Snacks,60.00,4
+D01,Ice Cream Cup,Desserts,40.00,10
+H01,Fruit Salad,Healthy,70.00,8
+T01,Mango Juice,Beverages,50.00,20
